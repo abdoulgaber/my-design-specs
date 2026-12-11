@@ -14,9 +14,9 @@ body{margin:0;background:#000}
 a{color:#c4b5fd}a:hover{color:#ddd6fe}
 *{box-sizing:border-box}
 button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,input:focus-visible{outline:2px solid #c4b5fd;outline-offset:2px}
-.orb{position:relative;border-radius:50%;overflow:hidden;flex:none;animation:breathe 3.4s ease-in-out infinite}
-.orb::before{content:"";position:absolute;inset:4%;border-radius:50%;background:conic-gradient(from 90deg,#0000,#8B5CF680,#0000 28%,#38BDF870,#0000 55%,#F0ABFC66,#0000 80%);filter:blur(5px);animation:spin 8s linear infinite;mix-blend-mode:screen}
-.orb::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 32% 24%,#ffffffb0 0,#fff0 13%),radial-gradient(circle at 50% 50%,#0000 60%,#ffffff26 70%,#0000 73%)}
+.orb{position:relative;border-radius:50%;overflow:hidden;flex:none;background:#0b0612 url(/_blob/34b2c4e14beca61f80c483183faa4961) center/cover no-repeat;transition:filter .6s;animation:breathe 3.4s ease-in-out infinite}
+.orb::before{content:"";position:absolute;inset:4%;border-radius:50%;background:conic-gradient(from 90deg,#0000,#8B5CF680,#0000 28%,#38BDF870,#0000 55%,#F0ABFC66,#0000 80%);filter:blur(5px);opacity:.4;animation:spin 8s linear infinite;mix-blend-mode:screen}
+.orb::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 104%,#c4b5fd88 0,#a78bfa00 46%);mix-blend-mode:screen}
 .eye{position:absolute;z-index:2;top:34%;width:10%;height:26%;border-radius:99px;background:#fff;box-shadow:0 0 6px #fff,0 0 14px #c4b5fd;animation:blink 4.2s infinite}
 .eye.h{background:none;border:solid #fff;border-width:2px 2px 0;border-radius:99px 99px 0 0;height:11%;top:40%;width:13%;box-shadow:0 -2px 8px #c4b5fd}
 @keyframes breathe{50%{transform:scale(1.03) translateY(-3px)}}
@@ -46,7 +46,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,input:focu
 <div data-madar-chat class="scroll" style="flex: 1; min-height: 0; overflow-y: auto; padding: 8px 20px 24px; position: relative">
 <sc-if value="{{isHome}}" hint-placeholder-val="{{ true }}">
 <div class="in" style="padding-top: 72px">
-<div class="orb" style="width: 96px; height: 96px; background: {{orbBg}}; box-shadow: {{orbSh}}"><i class="eye" style="left: 34%"></i><i class="eye" style="left: 56%"></i></div>
+<div class="orb" style="width: 96px; height: 96px; filter: {{orbF}}; box-shadow: {{orbSh}}"><i class="eye" style="left: 34%"></i><i class="eye" style="left: 56%"></i></div>
 <h1 style="margin: 28px 0 0; font-size: 34px; line-height: 1.3; font-weight: 700"><span style="background: {{nameGrad}}; -webkit-background-clip: text; background-clip: text; color: transparent">أهلاً يا عبدالله</span></h1>
 <p style="margin: 0; font-size: 34px; line-height: 1.3; font-weight: 700; color: #ffffff80">أساعدك في إيه النهارده؟</p>
 </div>
@@ -57,10 +57,10 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,input:focu
 <div class="in" style="display: flex; justify-content: flex-start; margin: 18px 0 10px"><div style="max-width: 80%; background: #1c1c1f; border: 1px solid #ffffff14; padding: 10px 16px; border-radius: 22px 22px 6px 22px; font-size: 16px; line-height: 1.6">{{m.text}}</div></div>
 </sc-if>
 <sc-if value="{{m.th}}" hint-placeholder-val="{{ false }}">
-<div class="in" style="display: flex; gap: 10px; align-items: center; margin: 14px 0"><div class="orb" style="width: 26px; height: 26px; background: {{m.orbBg}}; box-shadow: {{m.orbSh}}"><i class="eye" style="left: 30%"></i><i class="eye" style="left: 58%"></i></div><span class="shim" style="font-size: 15px">بيفكّر…</span></div>
+<div class="in" style="display: flex; gap: 10px; align-items: center; margin: 14px 0"><div class="orb" style="width: 26px; height: 26px; filter: {{m.orbF}}; box-shadow: {{m.orbSh}}"><i class="eye" style="left: 30%"></i><i class="eye" style="left: 58%"></i></div><span class="shim" style="font-size: 15px">بيفكّر…</span></div>
 </sc-if>
 <sc-if value="{{m.ai}}" hint-placeholder-val="{{ false }}">
-<div style="display: flex; gap: 10px; align-items: flex-start; margin: 14px 0 10px"><div class="orb" style="width: 26px; height: 26px; margin-top: 2px; background: {{m.orbBg}}; box-shadow: {{m.orbSh}}"><i class="eye" style="left: 30%"></i><i class="eye" style="left: 58%"></i></div><p style="margin: 0; font-size: 16px; line-height: 1.75; color: #ffffffd9"><sc-for list="{{m.toks}}" as="w" hint-placeholder-count="0"><span style="font-weight: {{w.fw}}; color: {{w.c}}">{{w.t}} </span></sc-for></p></div>
+<div style="display: flex; gap: 10px; align-items: flex-start; margin: 14px 0 10px"><div class="orb" style="width: 26px; height: 26px; margin-top: 2px; filter: {{m.orbF}}; box-shadow: {{m.orbSh}}"><i class="eye" style="left: 30%"></i><i class="eye" style="left: 58%"></i></div><p style="margin: 0; font-size: 16px; line-height: 1.75; color: #ffffffd9"><sc-for list="{{m.toks}}" as="w" hint-placeholder-count="0"><span style="font-weight: {{w.fw}}; color: {{w.c}}">{{w.t}} </span></sc-for></p></div>
 </sc-if>
 <sc-if value="{{m.ins}}" hint-placeholder-val="{{ false }}">
 <div class="in" style="margin: 4px 36px 0 0; border: 1px solid #F5A52447; background: linear-gradient(#F5A52412, #F5A52400 70%); border-radius: 20px; padding: 16px">
@@ -118,7 +118,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,input:focu
 <div role="status" aria-live="polite" style="position: absolute; top: 112px; left: 50%; transform: translateX(-50%); background: #1f1f23; border: 1px solid #ffffff24; padding: 10px 16px; border-radius: 99px; font-size: 13px; white-space: nowrap; opacity: {{toastO}}; transition: opacity .3s; pointer-events: none; z-index: 40">{{toast}}</div>
 
 <div aria-hidden="{{voiceHidden}}" style="position: absolute; inset: 0; z-index: 10; background: {{voiceBg}}; opacity: {{voiceO}}; visibility: {{voiceVis}}; transition: opacity .45s, visibility .45s; display: flex; flex-direction: column; align-items: center; padding-top: 210px">
-<div class="orb" style="width: 176px; height: 176px; background: {{orbBg}}; box-shadow: {{orbShBig}}"><i class="{{eyeCls}}" style="left: 34%"></i><i class="{{eyeCls}}" style="left: 56%"></i></div>
+<div class="orb" style="width: 176px; height: 176px; filter: {{orbF}}; box-shadow: {{orbShBig}}"><i class="{{eyeCls}}" style="left: 34%"></i><i class="{{eyeCls}}" style="left: 56%"></i></div>
 <p aria-live="polite" style="margin: 40px 28px 0; min-height: 44px; font-size: 26px; font-weight: 600; text-align: center; color: {{voiceC}}">{{voiceText}}</p>
 <div aria-hidden="true" style="display: flex; align-items: center; gap: 4px; height: 56px; margin-top: 18px"><sc-for list="{{bars}}" as="b" hint-placeholder-count="28"><span class="bar" style="height: {{b.h}}; background: {{b.c}}; animation-delay: {{b.d}}"></span></sc-for></div>
 <button class="icn" aria-label="اقفل الصوت" onClick="{{closeVoice}}" style="position: absolute; bottom: 48px; left: 50%; transform: translateX(-50%); width: 52px; height: 52px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
@@ -171,6 +171,7 @@ class Component extends DCLogic {
   get s() { return Object.assign(this.def(), this.state || {}); }
   k() { return this.props.slowMo ? 3 : 1; }
   acc() { const a = this.props.accent; return /^#[0-9a-fA-F]{6}$/.test(a || '') ? a : '#A78BFA'; }
+  hue(h) { const r = parseInt(h.slice(1, 3), 16) / 255, g = parseInt(h.slice(3, 5), 16) / 255, b = parseInt(h.slice(5, 7), 16) / 255, mx = Math.max(r, g, b), d = mx - Math.min(r, g, b); if (!d) return 0; let x = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4; x *= 60; return x < 0 ? x + 360 : x; }
   uid() { this._id = (this._id || 0) + 1; return 'm' + this._id; }
   later(fn, ms) { const id = setTimeout(fn, ms * this.k()); (this._t = this._t || []).push(id); return id; }
   upd(fn) { this._m = fn(this._m || []); this.setState({ msgs: this._m }); }
@@ -282,10 +283,10 @@ class Component extends DCLogic {
   noMenu = (e) => { if (e && e.preventDefault) e.preventDefault(); };
   renderVals() {
     const s = this.s, A = this.acc(), K = this.contacts();
-    const orbBg = 'radial-gradient(circle at 50% 108%, ' + A + ' 0, ' + A + '00 58%), radial-gradient(circle at 50% 45%, #1a1030 0, #050308 72%)';
-    const orbSh = 'inset 0 0 0 1px ' + A + '66, inset 0 -6px 14px ' + A + 'aa, 0 0 18px ' + A + '40';
+    const orbF = 'hue-rotate(' + Math.round(this.hue(A) - this.hue('#A78BFA')) + 'deg)';
+    const orbSh = 'inset 0 0 0 1px #c4b5fd55, 0 0 16px #8b5cf650';
     const rows = s.msgs.map(m => {
-      const r = { orbBg, orbSh };
+      const r = { orbF, orbSh };
       if (m.kind === 'u') return Object.assign(r, { u: true, text: m.text });
       if (m.kind === 'th') return Object.assign(r, { th: true });
       if (m.kind === 'ai') return Object.assign(r, { ai: true, toks: m.toks.slice(0, m.n).map(w => ({ t: w.t, fw: w.b ? '700' : '400', c: w.b ? '#ffffff' : '#ffffffd0' })) });
@@ -306,8 +307,8 @@ class Component extends DCLogic {
     const glowC = s.glow === 'send' ? '#34D399' : A;
     return {
       ambient: 'radial-gradient(closest-side, ' + A + '30, ' + A + '00)',
-      orbBg, orbSh: 'inset 0 0 0 1px ' + A + '66, inset 0 -12px 30px ' + A + 'aa, 0 0 48px ' + A + '40',
-      orbShBig: 'inset 0 0 0 1px ' + A + '80, inset 0 -22px 50px ' + A + 'bb, 0 0 90px ' + A + '55',
+      orbF, orbSh: 'inset 0 0 0 1px #c4b5fd55, 0 0 44px #8b5cf655',
+      orbShBig: 'inset 0 0 0 1px #c4b5fd66, 0 0 90px #8b5cf670',
       nameGrad: 'linear-gradient(90deg, #F0ABFC, ' + A + ')',
       isHome: s.msgs.length === 0, rows, draft: s.draft,
       reset: this.reset, submit: this.submit, onDraft: this.onDraft, sug1: this.sug1, sug2: this.sug2, sug3: this.sug3,
