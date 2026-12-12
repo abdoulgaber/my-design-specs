@@ -4,12 +4,23 @@
 <meta charset="utf-8">
 <title>مدار · تحويل بالذكاء الاصطناعي</title>
 <script src="./support.js"></script>
+<script src="/_blob/39cfad7f6c7183743633a9c98e680734"></script>
 </head>
 <body>
 <x-dc>
 <helmet>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap">
 <style>
+@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:400;font-display:swap;src:url(/_blob/1d9b1892e4efeee8800a985fd1488fc3) format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1}
+@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:400;font-display:swap;src:url(/_blob/6086a96d2ede9164d6a94c0e0b3ff1b7) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:500;font-display:swap;src:url(/_blob/135794f756d0543492ecfd4ed9f7563b) format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1}
+@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:500;font-display:swap;src:url(/_blob/947290e855b8a9326f9bb666e3bed1ed) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:600;font-display:swap;src:url(/_blob/b348b5c7faffdcd725a058db76cee78b) format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1}
+@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:600;font-display:swap;src:url(/_blob/6a6837de30db7b608c1e1763b1146faf) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:700;font-display:swap;src:url(/_blob/0a79a275e94ef11b4c50269867b81d9a) format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1}
+@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:700;font-display:swap;src:url(/_blob/7579b183a30116e146971fb94f791c83) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+.dwl{grid-area:1/1;min-width:0;min-height:0;isolation:isolate;display:flex;flex-direction:column;align-items:center;padding:78px 20px 124px}
+.dwo{grid-area:1/1;position:relative;z-index:2;pointer-events:none}
+:where([data-dw-layer="overlay"])>*{pointer-events:auto}
 body{margin:0;background:#000}
 a{color:#c4b5fd}a:hover{color:#ddd6fe}
 *{box-sizing:border-box}
@@ -126,48 +137,58 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,input:focu
 
 <div aria-hidden="true" style="position: absolute; inset: 0; z-index: 20; background: #000; opacity: {{dimO}}; transition: opacity .4s; pointer-events: none"></div>
 
-<section role="dialog" aria-label="تحويل" aria-hidden="{{sheetHidden}}" style="position: absolute; left: 8px; right: 8px; bottom: 8px; height: 560px; z-index: 21; border-radius: 40px; background: #0f0f11; border: 1px solid {{sheetBd}}; box-shadow: {{sheetSh}}; transform: translateY({{sheetY}}); visibility: {{sheetVis}}; transition: transform .55s cubic-bezier(.32,.72,0,1), visibility .55s, box-shadow .6s, border-color .6s; padding: 10px 20px 24px; display: flex; flex-direction: column; align-items: center">
-<div aria-hidden="true" style="width: 40px; height: 5px; border-radius: 9px; background: #ffffff33"></div>
-<div style="position: relative; width: 100%; display: flex; justify-content: center; align-items: center; height: 52px; margin-top: 4px"><strong style="font-size: 17px">تحويل</strong><button class="icn" aria-label="اقفل التحويل" onClick="{{closeSheet}}" style="position: absolute; left: 0"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
+<section data-madar-wave role="dialog" aria-label="تحويل" aria-hidden="{{sheetHidden}}" style="position: absolute; left: 8px; right: 8px; bottom: 8px; height: 560px; z-index: 21; border-radius: 40px; overflow: hidden; display: grid; isolation: isolate; background: #0f0f11; border: 1px solid {{sheetBd}}; box-shadow: {{sheetSh}}; transform: translateY({{sheetY}}); visibility: {{sheetVis}}; transition: transform .55s cubic-bezier(.32,.72,0,1), visibility .55s, box-shadow .6s, border-color .6s">
 
-<div style="position: relative; width: 96px; height: 96px; margin-top: 18px">
+<div data-dw-layer="content" class="dwl" style="background: #0f0f11">
+<div style="position: relative; width: 96px; height: 96px">
 <svg width="96" height="96" viewBox="0 0 96 96" aria-hidden="true" style="position: absolute; inset: 0; transform: rotate(-90deg)"><circle cx="48" cy="48" r="45" fill="none" stroke="#ffffff1f" stroke-width="2.5"></circle><circle cx="48" cy="48" r="45" fill="none" stroke="{{ringC}}" stroke-width="3" stroke-linecap="round" stroke-dasharray="282.7" stroke-dashoffset="{{ringOff}}"></circle></svg>
 <span style="position: absolute; inset: 12px; border-radius: 50%; background: {{payGrad}}; display: grid; place-items: center; font-weight: 700; font-size: 22px">{{payIni}}</span>
-<sc-if value="{{isDone}}" hint-placeholder-val="{{ false }}"><span class="in" style="position: absolute; inset: 12px; border-radius: 50%; background: #34D399; display: grid; place-items: center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#04140d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="chk" d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></sc-if>
-<div aria-hidden="true" style="position: absolute; left: 48px; top: 48px; width: 0; height: 0"><sc-for list="{{conf}}" as="p" hint-placeholder-count="0"><i style="position: absolute; left: 0; top: 0; width: {{p.w}}; height: {{p.h}}; border-radius: 2px; background: {{p.c}}; opacity: {{p.o}}; transform: {{p.tf}}"></i></sc-for></div>
 </div>
-
 <div style="margin-top: 18px; display: flex; align-items: baseline; gap: 6px"><span style="font-size: 52px; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums">{{amount}}</span><span style="font-size: 16px; color: #ffffffa6">ج.م</span></div>
-
-<sc-if value="{{isReview}}" hint-placeholder-val="{{ false }}">
 <p style="margin: 4px 0 0; font-size: 14px; color: #ffffffa6">ل{{payName}} · {{payBank}}</p>
 <div style="width: 100%; margin-top: 20px; border-radius: 20px; background: #17171a; border: 1px solid #ffffff12">
 <div style="display: flex; justify-content: space-between; padding: 14px 16px; border-bottom: 1px solid #ffffff12; font-size: 14px"><span style="color: #ffffffa6">من</span><strong>الحساب الجاري ••٢٢٤١</strong></div>
 <div style="display: flex; justify-content: space-between; padding: 14px 16px; font-size: 14px"><span style="color: #ffffffa6">الرسوم والوصول</span><strong>مجاناً · فوري</strong></div>
 </div>
 <p style="margin: 12px 0 0; font-size: 13px; color: #ffffffa6">رصيدك بعد التحويل: ٤٧٬٢٥٠ ج.م</p>
-<button onPointerDown="{{holdStart}}" onPointerUp="{{holdEnd}}" onPointerCancel="{{holdEnd}}" onKeyDown="{{holdKey}}" onKeyUp="{{holdKeyUp}}" onContextMenu="{{noMenu}}" style="position: relative; margin-top: auto; width: 100%; height: 58px; border-radius: 99px; border: 0; background: #f4f4f5; color: #0a0a0a; font-size: 16px; font-weight: 600; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none">
-<span aria-hidden="true" style="position: absolute; top: 0; bottom: 0; right: 0; width: {{holdPct}}; background: {{holdFill}}"></span>
-<span style="position: relative">{{holdLabel}}</span>
-</button>
-<p style="margin: 10px 0 0; font-size: 12px; color: #ffffff8c">سيب قبل ما يكمّل لو عايز تلغي</p>
-</sc-if>
-<sc-if value="{{isSending}}" hint-placeholder-val="{{ false }}"><p class="shim" style="margin: 8px 0 0; font-size: 16px">بيتحوّل ل{{payName}}…</p></sc-if>
-<sc-if value="{{isDone}}" hint-placeholder-val="{{ false }}">
-<div class="in" style="display: flex; flex-direction: column; align-items: center; width: 100%; flex: 1">
-<strong style="margin-top: 6px; font-size: 26px">اتحوّلوا</strong>
-<p style="margin: 6px 0 0; font-size: 14px; color: #ffffffa6; text-align: center">وصلوا ل{{payName}} دلوقتي · رقم العملية ٤٨٢١٩٣</p>
-<button onClick="{{closeSheet}}" style="margin-top: auto; width: 100%; height: 56px; border: 0; border-radius: 99px; background: #f4f4f5; color: #0a0a0a; font-size: 16px; font-weight: 600">تم</button>
 </div>
-</sc-if>
+
+<div data-dw-layer="revealed" class="dwl" style="opacity: 0; pointer-events: none; background: radial-gradient(120% 70% at 50% 0%, #34D3992e, #34D39900 60%), #07130e">
+<div style="position: relative; width: 96px; height: 96px">
+<span style="position: absolute; inset: 0; border-radius: 50%; box-shadow: 0 0 0 3px #34D399, 0 0 40px #34D39966"></span>
+<span style="position: absolute; inset: 12px; border-radius: 50%; background: #34D399; display: grid; place-items: center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#04140d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="{{chkCls}}" d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>
+<div aria-hidden="true" style="position: absolute; left: 48px; top: 48px; width: 0; height: 0"><sc-for list="{{conf}}" as="p" hint-placeholder-count="0"><i style="position: absolute; left: 0; top: 0; width: {{p.w}}; height: {{p.h}}; border-radius: 2px; background: {{p.c}}; opacity: {{p.o}}; transform: {{p.tf}}"></i></sc-for></div>
+</div>
+<div style="margin-top: 18px; display: flex; align-items: baseline; gap: 6px"><span style="font-size: 52px; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums">١٬٠٠٠</span><span style="font-size: 16px; color: #A7F3D0">ج.م</span></div>
+<p style="margin: 4px 0 0; font-size: 14px; color: #A7F3D0">وصلوا ل{{payName}} دلوقتي</p>
+<div style="width: 100%; margin-top: 20px; border-radius: 20px; background: #0d1f17; border: 1px solid #34D39926">
+<div style="display: flex; justify-content: space-between; padding: 14px 16px; border-bottom: 1px solid #34D3991f; font-size: 14px"><span style="color: #ffffffa6">رقم العملية</span><strong>٤٨٢١٩٣</strong></div>
+<div style="display: flex; justify-content: space-between; padding: 14px 16px; font-size: 14px"><span style="color: #ffffffa6">إلى</span><strong>{{payBank}}</strong></div>
+</div>
+<p style="margin: 12px 0 0; font-size: 13px; color: #ffffffa6">رصيدك دلوقتي: ٤٧٬٢٥٠ ج.م</p>
+</div>
+
+<div data-dw-layer="overlay" data-dw-skip class="dwo">
+<div style="position: absolute; top: 10px; left: 20px; right: 20px; display: flex; flex-direction: column; align-items: center">
+<div aria-hidden="true" style="width: 40px; height: 5px; border-radius: 9px; background: #ffffff33"></div>
+<div style="position: relative; width: 100%; display: flex; justify-content: center; align-items: center; height: 52px; margin-top: 4px"><strong aria-live="polite" style="font-size: 17px">{{sheetTitle}}</strong><button class="icn" aria-label="اقفل التحويل" onClick="{{closeSheet}}" style="position: absolute; left: 0; opacity: {{xO}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
+</div>
+<div style="position: absolute; left: 20px; right: 20px; bottom: 24px; display: flex; flex-direction: column; align-items: center">
+<button data-madar-hold onPointerDown="{{holdStart}}" onPointerUp="{{holdEnd}}" onPointerCancel="{{holdEnd}}" onKeyDown="{{holdKey}}" onKeyUp="{{holdKeyUp}}" onClick="{{btnClick}}" onContextMenu="{{noMenu}}" style="position: relative; width: 100%; height: 58px; border-radius: 99px; border: 0; background: {{btnBg}}; color: {{btnC}}; font-size: 16px; font-weight: 600; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; transition: background .45s, color .45s">
+<span aria-hidden="true" style="position: absolute; top: 0; bottom: 0; right: 0; width: {{holdPct}}; background: {{holdFill}}; opacity: {{fillO}}; transition: opacity .45s"></span>
+<span class="{{btnCls}}" style="position: relative">{{holdLabel}}</span>
+</button>
+<p style="margin: 10px 0 0; font-size: 12px; color: #ffffff8c">{{hint}}</p>
+</div>
+</div>
 </section>
 
 <div aria-hidden="true" class="{{glowCls}}" style="position: absolute; inset: 0; z-index: 30; border-radius: 48px; pointer-events: none; box-shadow: {{glowSh}}; opacity: {{glowO}}; transition: opacity .6s, box-shadow .6s"></div>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#A78BFA","options":["#A78BFA","#60A5FA","#34D399","#F5A524"]},"slowMo":{"editor":"boolean","default":false},"$preview":{"width":390,"height":844}}'>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#A78BFA","options":["#A78BFA","#60A5FA","#34D399","#F5A524"]},"slowMo":{"editor":"boolean","default":false},"wavePalette":{"editor":"enum","default":"colorful","options":["colorful","green","ocean","sunset","mono"]},"$preview":{"width":390,"height":844}}'>
 class Component extends DCLogic {
-  def() { return { msgs: [], draft: '', busy: false, glow: 'none', voice: false, vN: 0, sheet: false, stage: 'review', hold: 0, holding: false, count: 0, conf: null, toast: '', payee: null, cardId: null, liked: false }; }
+  def() { return { msgs: [], draft: '', busy: false, glow: 'none', voice: false, vN: 0, sheet: false, stage: 'review', landed: false, hold: 0, holding: false, count: 0, conf: null, toast: '', payee: null, cardId: null, liked: false }; }
   get s() { return Object.assign(this.def(), this.state || {}); }
   k() { return this.props.slowMo ? 3 : 1; }
   acc() { const a = this.props.accent; return /^#[0-9a-fA-F]{6}$/.test(a || '') ? a : '#A78BFA'; }
@@ -178,8 +199,29 @@ class Component extends DCLogic {
   push(o) { this.upd(m => m.concat([Object.assign({ id: this.uid() }, o)])); }
   ar(n) { return Number(n).toLocaleString('ar-EG'); }
   toast(t) { this.setState({ toast: t }); clearTimeout(this._tt); this._tt = setTimeout(() => this.setState({ toast: '' }), 2200); }
-  componentWillUnmount() { (this._t || []).forEach(clearTimeout); cancelAnimationFrame(this._raf); cancelAnimationFrame(this._raf2); cancelAnimationFrame(this._raf3); }
+  componentWillUnmount() { (this._t || []).forEach(clearTimeout); cancelAnimationFrame(this._raf); cancelAnimationFrame(this._raf2); cancelAnimationFrame(this._raf3); this.dropWave(); }
+  componentDidMount() { this.wave(); }
+  layers() { const root = document.querySelector('[data-madar-wave]'); if (!root) return null;
+    return { root, c: root.querySelector('[data-dw-layer="content"]'), r: root.querySelector('[data-dw-layer="revealed"]'), btn: root.querySelector('[data-madar-hold]') }; }
+  wave() {
+    const L = this.layers(); if (!L || !L.c || !L.r) return null;
+    if (this._wave && this._waveRoot === L.root) { this.waveOpts(); return this._wave; }
+    this.dropWave();
+    const DW = window.DistortionWaves; if (!DW || !DW.WaveController) return null;
+    try { this._wave = new DW.WaveController(L.root, L.c, L.r); this._waveRoot = L.root; } catch (err) { this._wave = null; return null; }
+    this._wk = ''; this.waveOpts(); return this._wave;
+  }
+  waveOpts() {
+    const pal = this.props.wavePalette || 'colorful', k = this.k(), key = pal + k; if (!this._wave || key === this._wk) return; this._wk = key;
+    try { this._wave.update({ type: 'vertical', palette: pal, waveStyle: { anticipation: 0.5 * k, travel: 2.28 * k, rimFade: 3.03 * k }, onFinish: (rev) => { if (rev) this.landed(); } }); } catch (err) {}
+  }
+  dropWave() { if (this._wave) { try { this._wave.destroy(); } catch (err) {} } this._wave = null; this._waveRoot = null; }
+  waveReset() {
+    const w = this.wave(); if (w) { try { w.reset(); } catch (err) {} return; }
+    const L = this.layers(); if (L) { L.r.style.transition = 'none'; L.r.style.opacity = '0'; L.r.style.pointerEvents = 'none'; L.r.setAttribute('aria-hidden', 'true'); }
+  }
   componentDidUpdate() {
+    this.waveOpts();
     const el = document.querySelector('[data-madar-chat]'); if (!el) return;
     const key = (this._m || []).map(x => x.id + ':' + (x.n || 0)).join(',');
     if (key !== this._sk) { this._sk = key; el.scrollTo({ top: el.scrollHeight, behavior: 'smooth' }); }
@@ -226,9 +268,17 @@ class Component extends DCLogic {
     const t0 = performance.now(), D = 1300 * this.k();
     const loop = () => { const p = Math.min(1, (performance.now() - t0) / D), e = 1 - Math.pow(1 - p, 3);
       this.setState({ count: Math.round(1000 * e) });
-      if (p < 1) this._raf3 = requestAnimationFrame(loop); else this.later(() => { this.setState({ stage: 'done' }); this.burst(); }, 150); };
+      if (p < 1) this._raf3 = requestAnimationFrame(loop); else this.later(() => this.sweep(), 120); };
     loop();
   }
+  sweep() {
+    this.setState({ stage: 'done' });
+    const w = this.wave(), L = this.layers();
+    if (w && L) { try { w.play({ source: L.btn }); return; } catch (err) {} }
+    if (L) { L.r.style.transition = 'opacity .4s'; L.r.style.opacity = '1'; L.r.style.pointerEvents = 'auto'; L.r.removeAttribute('aria-hidden'); }
+    this.later(() => this.landed(), 400);
+  }
+  landed() { if (this.s.stage !== 'done' || this.s.landed) return; this.setState({ landed: true }); this.burst(); }
   burst() {
     const A = this.acc(), cols = ['#34D399', '#A7F3D0', '#ffffff', A, '#5EEAD4'];
     this._ps = Array.from({ length: 44 }, (_, i) => { const a = -Math.PI / 2 + (Math.random() - 0.5) * Math.PI * 1.4, v = 260 + Math.random() * 340;
@@ -240,11 +290,12 @@ class Component extends DCLogic {
   finish() {
     const s = this.s, c = s.payee || this.contacts()[0];
     this.setState({ sheet: false, glow: 'none', conf: null });
+    this.later(() => { if (!this.s.sheet) { this.waveReset(); this.setState({ stage: 'review', landed: false }); } }, 650);
     this.upd(m => m.map(x => x.id === s.cardId ? Object.assign({}, x, { sent: true }) : x));
     this.later(() => this.stream('اتحوّلوا ووصلوا **ل' + c.name + '** فوراً. رصيدك دلوقتي **٤٧٬٢٥٠ ج.م.**', () => this.chips(['صرفت كام على الأكل الشهر ده؟'])), 500);
   }
   reset = () => { (this._t || []).forEach(clearTimeout); this._t = []; this._vg = (this._vg || 0) + 1; this._holding = false;
-    cancelAnimationFrame(this._raf); cancelAnimationFrame(this._raf2); cancelAnimationFrame(this._raf3); this._m = []; this.setState(this.def()); };
+    cancelAnimationFrame(this._raf); cancelAnimationFrame(this._raf2); cancelAnimationFrame(this._raf3); this._m = []; this.waveReset(); this.setState(this.def()); };
   submit = (e) => { if (e && e.preventDefault) e.preventDefault(); this.send(this.s.draft); };
   onDraft = (e) => this.setState({ draft: e.target.value });
   sug1 = () => this.send('أقدر أشتري آيفون بـ ٦٥٬٠٠٠؟');
@@ -278,8 +329,9 @@ class Component extends DCLogic {
     const loop = () => { if (this._holding) return; const p = Math.max(0, p0 - (performance.now() - t0) / 320); this.setState({ hold: p, holding: false }); if (p > 0) this._raf = requestAnimationFrame(loop); };
     loop(); if (p0 > 0.08 && p0 < 1) this.toast('سيبت بدري، ماتحوّلش ولا جنيه');
   };
-  holdKey = (e) => { if ((e.key === ' ' || e.key === 'Enter') && !e.repeat) { e.preventDefault(); this.holdStart(null); } };
-  holdKeyUp = (e) => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); this.holdEnd(); } };
+  holdKey = (e) => { if (this.s.stage !== 'review') return; if ((e.key === ' ' || e.key === 'Enter') && !e.repeat) { e.preventDefault(); this.holdStart(null); } };
+  holdKeyUp = (e) => { if (this.s.stage !== 'review') return; if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); this.holdEnd(); } };
+  btnClick = () => { if (this.s.stage === 'done' && this.s.landed) this.closeSheet(); };
   noMenu = (e) => { if (e && e.preventDefault) e.preventDefault(); };
   renderVals() {
     const s = this.s, A = this.acc(), K = this.contacts();
@@ -295,7 +347,7 @@ class Component extends DCLogic {
         copy: () => { const last = (this._m || []).filter(x => x.kind === 'ai').pop(); try { navigator.clipboard.writeText(last ? last.text : '').catch(() => {}); } catch (err) {} this.toast('اتنسخ الرد'); } });
       if (m.kind === 'chips') return Object.assign(r, { chips: true, items: m.items.map(l => ({ label: l, go: () => this.send(l) })) });
       if (m.kind === 'pick') return Object.assign(r, { pick: true, cs: K.map(c => ({ ...c, dis: !!m.picked, o: m.picked && m.picked !== c.id ? 0.4 : 1, bd: m.picked === c.id ? '#34D39980' : '#ffffff1a', mark: m.picked === c.id ? '✓' : '', pick: () => this.pick(m.id, c) })) });
-      if (m.kind === 'card') return Object.assign(r, { card: true, name: m.c.name, ini: m.c.ini, bank: m.c.bank, grad: m.c.grad, open: !m.sent, sent: !!m.sent, review: () => { if (!this.s.busy) this.setState({ sheet: true, stage: 'review', hold: 0, count: 0, cardId: m.id, payee: m.c }); } });
+      if (m.kind === 'card') return Object.assign(r, { card: true, name: m.c.name, ini: m.c.ini, bank: m.c.bank, grad: m.c.grad, open: !m.sent, sent: !!m.sent, review: () => { if (this.s.busy) return; this.waveReset(); this.setState({ sheet: true, stage: 'review', landed: false, hold: 0, count: 0, cardId: m.id, payee: m.c }); this.later(() => { const w = this.wave(); if (w) { try { Promise.resolve(w.prepare()).catch(() => {}); } catch (err) {} } }, 650); } });
       return r;
     });
     const p = s.payee || K[0], st = s.stage, open = s.sheet;
@@ -313,7 +365,7 @@ class Component extends DCLogic {
       isHome: s.msgs.length === 0, rows, draft: s.draft,
       reset: this.reset, submit: this.submit, onDraft: this.onDraft, sug1: this.sug1, sug2: this.sug2, sug3: this.sug3,
       openVoice: this.openVoice, closeVoice: this.closeVoice, closeSheet: this.closeSheet,
-      holdStart: this.holdStart, holdEnd: this.holdEnd, holdKey: this.holdKey, holdKeyUp: this.holdKeyUp, noMenu: this.noMenu,
+      holdStart: this.holdStart, holdEnd: this.holdEnd, holdKey: this.holdKey, holdKeyUp: this.holdKeyUp, noMenu: this.noMenu, btnClick: this.btnClick,
       toast: s.toast, toastO: s.toast ? 1 : 0,
       voiceO: s.voice ? 1 : 0, voiceVis: s.voice ? 'visible' : 'hidden', voiceHidden: !s.voice,
       voiceBg: 'radial-gradient(120% 70% at 50% 34%, ' + A + '38, ' + A + '00 62%), #000',
@@ -327,9 +379,14 @@ class Component extends DCLogic {
       payName: p.name, payBank: p.bank, payIni: p.ini, payGrad: p.grad,
       ringC: green ? '#34D399' : A, ringOff: (282.7 * (1 - (green ? 1 : s.hold))).toFixed(1),
       amount: this.ar(st === 'sending' ? s.count : 1000),
-      isReview: st === 'review', isSending: st === 'sending', isDone: st === 'done',
-      holdPct: (s.hold * 100).toFixed(1) + '%', holdFill: 'linear-gradient(to left, ' + A + ', #60A5FA)',
-      holdLabel: s.holding ? 'كمّل ضاغط…' : 'اضغط مطوّلاً لتأكيد التحويل',
+      chkCls: s.landed ? 'chk' : '',
+      sheetTitle: st === 'review' ? 'تحويل' : st === 'sending' ? 'بيتحوّل…' : 'اتحوّلوا',
+      xO: st === 'sending' ? 0.3 : 1,
+      btnBg: st === 'done' ? '#34D399' : st === 'sending' ? '#1b1b1f' : '#f4f4f5', btnC: st === 'done' ? '#04140d' : '#0a0a0a',
+      btnCls: st === 'sending' ? 'shim' : '', fillO: st === 'review' ? 1 : 0,
+      holdPct: (st === 'review' ? s.hold * 100 : 100).toFixed(1) + '%', holdFill: 'linear-gradient(to left, ' + A + ', #60A5FA)',
+      holdLabel: st === 'sending' ? 'بيتحوّل ل' + p.name + '…' : st === 'done' ? 'تم' : s.holding ? 'كمّل ضاغط…' : 'اضغط مطوّلاً لتأكيد التحويل',
+      hint: st === 'review' ? 'سيب قبل ما يكمّل لو عايز تلغي' : st === 'sending' ? 'ماتقفلش، ثانية واحدة' : 'الإيصال اتحفظ في المحادثة',
       conf,
       glowO: s.glow === 'none' ? 0 : 1, glowCls: s.glow === 'think' ? 'pulse' : '',
       glowSh: 'inset 0 0 0 1.5px ' + glowC + 'cc, inset 0 0 36px ' + glowC + '66, inset 0 0 90px ' + glowC + '26'
